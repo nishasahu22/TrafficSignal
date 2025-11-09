@@ -1,0 +1,46 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 20px;
+}
+
+.intersection {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 40px 0;
+}
+
+.traffic-light {
+  background: #333;
+  padding: 10px;
+  border-radius: 8px;
+  width: 70px;
+}
+
+.light {
+  height: 50px;
+  width: 50px;
+  margin: 10px auto;
+  border-radius: 50%;
+  background: #4a4a4a;
+  opacity: 0.3;
+}
+
+.light.red.active {
+  background: red;
+  opacity: 1;
+  box-shadow: 0 0 15px red;
+}
+
+.light.yellow.active {
+  background: yellow;
+  opacity: 1;
+  box-shadow: 0 0 15px yellow;
+}
+
+.light.green.active {
+  background: green;
+  opacity: 1;
+  box-shadow: 0 0 15px green;
+}
